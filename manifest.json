@@ -1,0 +1,22 @@
+{
+  "name": "Screenshot to Clipboard and Downloads",
+  "description": "Take screenshot of current tab with a shortcut",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["activeTab", "scripting", "tabs", "downloads", "offscreen"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "take-screenshot": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S"
+      },
+      "description": "Take screenshot of current tab"
+    }
+  },
+  "action": {
+    "default_title": "Quick Screenshot",
+    "default_popup": "popup.html"
+  }
+}
